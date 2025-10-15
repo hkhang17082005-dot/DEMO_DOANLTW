@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSDSQLQuanAn\\QLQUANAN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|d:\\csdsqlquanan\\qlquanan\\qlquanan\\fqlqa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|solutionrelative:qlquanan\\fqlqa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|d:\\csdsqlquanan\\qlquanan\\qlquanan\\fqlqa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|solutionrelative:qlquanan\\fqlqa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|D:\\CSDSQLQuanAn\\QLQUANAN\\qlquanan\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|solutionrelative:qlquanan\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|D:\\CSDSQLQuanAn\\QLQUANAN\\qlquanan\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|solutionrelative:qlquanan\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|D:\\CSDSQLQuanAn\\QLQUANAN\\qlquanan\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{195EAD87-A37E-4BA1-A23A-49D6F070759C}|QLQUANAN\\QLQUANAN.csproj|solutionrelative:qlquanan\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\Admin.cs",
+              "RelativeDocumentMoniker": "QLQUANAN\\Admin.cs",
+              "ToolTip": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\Admin.cs",
+              "RelativeToolTip": "QLQUANAN\\Admin.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAkwAUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:28:05.904Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Admin.cs [Design]",
+              "DocumentMoniker": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\Admin.cs",
+              "RelativeDocumentMoniker": "QLQUANAN\\Admin.cs",
+              "ToolTip": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\Admin.cs [Design]",
+              "RelativeToolTip": "QLQUANAN\\Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:24:23.35Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fQLQA.cs",
+              "DocumentMoniker": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\fQLQA.cs",
+              "RelativeDocumentMoniker": "QLQUANAN\\fQLQA.cs",
+              "ToolTip": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\fQLQA.cs",
+              "RelativeToolTip": "QLQUANAN\\fQLQA.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAswMgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:40:15.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\Form1.cs",
+              "RelativeDocumentMoniker": "QLQUANAN\\Form1.cs",
+              "ToolTip": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\Form1.cs [Design]",
+              "RelativeToolTip": "QLQUANAN\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T18:28:33.839Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "fQLQA.cs [Design]",
+              "DocumentMoniker": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\fQLQA.cs",
+              "RelativeDocumentMoniker": "QLQUANAN\\fQLQA.cs",
+              "ToolTip": "D:\\CSDSQLQuanAn\\QLQUANAN\\QLQUANAN\\fQLQA.cs [Design]",
+              "RelativeToolTip": "QLQUANAN\\fQLQA.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:11:12.823Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
